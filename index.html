@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- 1. Đoạn văn -->
+    <h2>1. Đoạn văn</h2>
+    <p>
+      Đây là một đoạn văn có sử dụng thẻ
+      <strong>in đậm</strong>,
+      <em>in nghiêng</em>,
+      và chữ bị gạch bỏ <del>không còn dùng nữa</del>.
+    </p>
+
+    <!-- 2. Danh sách -->
+    <h2>2. Danh sách</h2>
+    <h3>Danh sách không có thứ tự (ul):</h3>
+    <ul>
+      <li>Táo</li>
+      <li>Cam</li>
+      <li>Nho</li>
+    </ul>
+
+    <h3>Danh sách có thứ tự (ol):</h3>
+    <ol>
+      <li>Bước 1: Mở máy</li>
+      <li>Bước 2: Đăng nhập</li>
+      <li>Bước 3: Sử dụng</li>
+    </ol>
+
+    <h3>Danh sách lồng nhau:</h3>
+    <ul>
+      <li>
+        Động vật
+        <ul>
+          <li>Chó</li>
+          <li>Mèo</li>
+        </ul>
+      </li>
+      <li>
+        Hoa quả
+        <ol>
+          <li>Xoài</li>
+          <li>Chuối</li>
+        </ol>
+      </li>
+    </ul>
+
+    <!-- 3. Link và hình ảnh -->
+    <h2>3. Liên kết và Hình ảnh</h2>
+    <p>
+      <a href="https://www.google.com" target="_blank">Đi tới Google</a>
+    </p>
+    <img src="https://vcdn1-vnexpress.vnecdn.net/2019/12/10/su-tu-non-cat-tieng-gam-2840-1575947263.jpg?w=460&h=0&q=100&dpr=2&fit=crop&s=pf32OyU6Oz0cF4AbfPs9cg" alt="Sư tử" lazy="loading">
+
+    <!-- 4. Bảng -->
+    <h2>4. Bảng</h2>
+    <table border="1" cellspacing="0" cellpadding="5">
+      <thead>
+        <tr>
+          <th>Tên</th>
+          <th>Tuổi</th>
+          <th>Lớp</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="2">Thanh Dịu</td>
+          <td>24</td>
+          <td>12A4</td>
+        </tr>
+        <tr>
+          <td colspan="2">Ghi chú: Học giỏi</td>
+        </tr>
+        <tr>
+          <td>Tiến Dũng</td>
+          <td>24</td>
+          <td>12A4</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3">Tổng số học sinh: 2</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <!-- 5. Form -->
+    <h2> 5. Biểu mẫu đăng ký </h2>
+    <form action="" method="get">
+      <label> Họ và tên: <input type="text" name="fullname"></label>
+      <br><br>
+      <label> Email: <input type="email" name="email"></label>
+      <br><br>
+      <label> Mật khẩu: <input type="password" name="password">
+      </label>
+      <br><br>
+
+      <p> Giới tính: </p>
+      <label><input type="radio" name="gender" value="nam"> Nam </label>
+      <label><input type="radio" name="gender" value="nu"> Nữ </label>
+      <br><br>
+
+      <p>Sở thích:</p>
+      <label><input type="checkbox" name="hobby" value="doc-sach"> Đọc sách </label>
+      <label><input type="checkbox" name="hobby" value="the-thao"> Thể thao </label>
+      <label><input type="checkbox" name="hobby" value="am-nhac"> Âm nhạc </label>
+      <br><br>
+
+      <label>
+        Quốc gia:
+        <select name="country">
+          <option value="vn"> Việt Nam </option>
+          <option value="us"> Mỹ </option>
+          <option value="jp"> Nhật Bản </option>
+        </select>
+      </label>
+      <br><br>
+
+      <button type="submit"> Gửi </button>
+    </form>
+
+    <!-- 6. Nhúng nội dung -->
+    <h2>6. Nhúng nội dung</h2>
+    <h3>Video YouTube:</h3>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/yHikkFeIHNA?list=RDyHikkFeIHNA" title="NỖI ĐAU GIỮA HÒA BÌNH - HÒA MINZY x NGUYỄN VĂN CHUNG | OFFICIAL MUSIC VIDEO" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </body>
+</html>
